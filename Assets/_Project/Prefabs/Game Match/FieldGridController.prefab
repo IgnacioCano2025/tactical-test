@@ -1,0 +1,127 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &8971717349132479636
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 5635356771569174797}
+  - component: {fileID: 2594302421764238550}
+  m_Layer: 0
+  m_Name: GridCollisionDetector
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &5635356771569174797
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8971717349132479636}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 8284562638822326989}
+  m_RootOrder: 0
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &2594302421764238550
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8971717349132479636}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 93dd3626d3289274188e2c4bb822ef0d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  radius: 0.1
+  showEditorSettings: 1
+  sphereCastLevelOfDetail: 40
+--- !u!1 &9105974508773718689
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 8284562638822326989}
+  - component: {fileID: 1492712137247185860}
+  - component: {fileID: 2595345019743875450}
+  m_Layer: 0
+  m_Name: FieldGridController
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &8284562638822326989
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 9105974508773718689}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 5635356771569174797}
+  m_Father: {fileID: 0}
+  m_RootOrder: 0
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1492712137247185860
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 9105974508773718689}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 73cc8aa77765453c90820644f649fdeb, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  fieldGridPrefab: {fileID: 6767474474829983648, guid: 2701a18e86ee65b469a47ba657b3af9c,
+    type: 3}
+  goals: []
+  movementAreas: {fileID: 2595345019743875450}
+  gridCollisionDetector: {fileID: 2594302421764238550}
+--- !u!114 &2595345019743875450
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 9105974508773718689}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5d70dda181944860b0ed39209dceb89f, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  rightBackArea: {fileID: 11400000, guid: 3c6d72a00154681489f6bf6af5f98292, type: 2}
+  centerBackArea: {fileID: 11400000, guid: 8ffd0325727590a4e9f60252d116ed01, type: 2}
+  leftBackArea: {fileID: 11400000, guid: 167a6109e2f66f54792cc810f5e3389f, type: 2}
+  rightMidfielderArea: {fileID: 11400000, guid: 64b3544b837c27243b55624992dd529a,
+    type: 2}
+  centerMidfielderArea: {fileID: 11400000, guid: d05b861f056238d48abc69849b3d1b3e,
+    type: 2}
+  leftMidfielderArea: {fileID: 11400000, guid: d7a470a6f17f21048ab4a4ea7bd945d4, type: 2}
+  rightWingArea: {fileID: 11400000, guid: c3395d57c8cf29444b07b0d36f94cd08, type: 2}
+  leftWingArea: {fileID: 11400000, guid: 0a6e511feed21a446a43f09b92468e3a, type: 2}
+  centerForwardArea: {fileID: 11400000, guid: f04f5d86317e3ee439c2b4a7f41aad54, type: 2}
+  strikerArea: {fileID: 11400000, guid: 807897c928cc7bd4fb322767080f8dbf, type: 2}
+  crossArea: {fileID: 11400000, guid: 73bafdf7aae60e146b4420dc0eace689, type: 2}
+  assistPassArea: {fileID: 11400000, guid: aaf516824adbd164d903cec9ceeb8ec5, type: 2}
+  shootingArea: {fileID: 11400000, guid: 9253b9700f8061345a1ed55dd43bc377, type: 2}

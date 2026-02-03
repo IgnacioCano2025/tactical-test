@@ -1,0 +1,28 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3071f93152a4408b85ca92555af96a7b, type: 3}
+  m_Name: AthleteData 3
+  m_EditorClassIdentifier: 
+  defaultData: {fileID: 11400000, guid: 02fac6e149cc95e43afaf7b75b8972b7, type: 2}
+  data:
+    Id: 4
+    LastName: Walcot
+    Attack: 50
+    Defense: 50
+    Strength: 50
+    LowPass: 60
+    LongPass: 60
+    Reflexes: 30
+    Shooting: 65
+    Energy: 20
+    EnergyRecovery: 1
+    Role: 5

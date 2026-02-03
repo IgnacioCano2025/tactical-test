@@ -1,0 +1,20 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3a3d7bcdbd36a354eae373ff6b25093b, type: 3}
+  m_Name: WingBuff
+  m_EditorClassIdentifier: 
+  details: "Los defensores tienen un 15% m\xE1s de chances de robar la pelota al
+    taclear.\r"
+  image: {fileID: 21300000, guid: 1748e795fc2216743b74f9f19e87888e, type: 3}
+  backgroundImage: {fileID: -1287948030, guid: edcba71c8cc35cb4bbec1c49d497cf4e, type: 3}
+  halfTimeToSpawn: 0101
+  type: 4

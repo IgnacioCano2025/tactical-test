@@ -1,0 +1,28 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3d70a1c3a0de4b6b84925bdffa69c703, type: 3}
+  m_Name: 1_DefaultAttribute_RightBack
+  m_EditorClassIdentifier: 
+  role: 1
+  defaultData:
+    Id: 1
+    LastName: Silva
+    Attack: 45
+    Defense: 55
+    Strength: 55
+    LowPass: 55
+    LongPass: 55
+    Reflexes: 30
+    Shooting: 40
+    Energy: 20
+    EnergyRecovery: 1
+    Role: 1

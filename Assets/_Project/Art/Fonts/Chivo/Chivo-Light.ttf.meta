@@ -1,0 +1,30 @@
+fileFormatVersion: 2
+guid: 7bcd97f9a389b1645a41f16befd95425
+TrueTypeFontImporter:
+  externalObjects: {}
+  serializedVersion: 4
+  fontSize: 16
+  forceTextureCase: -2
+  characterSpacing: 0
+  characterPadding: 1
+  includeFontData: 1
+  fontNames:
+  - Chivo
+  fallbackFontReferences:
+  - {fileID: 12800000, guid: 0acf24feecd645746a903cd38bdb993d, type: 3}
+  - {fileID: 12800000, guid: 91da59455462d3f4fb47df20b27b8495, type: 3}
+  - {fileID: 12800000, guid: 023bf8a240dbaa54a986c30b499dec13, type: 3}
+  - {fileID: 12800000, guid: 18fccfd0ac70d0b43a99b25f5952536b, type: 3}
+  - {fileID: 12800000, guid: b03fc6adbcedc5245925dfa2ee8ccdd2, type: 3}
+  - {fileID: 12800000, guid: 99d8a6001fe545044b7bf0665399450b, type: 3}
+  - {fileID: 12800000, guid: a470358682b537c4db2392d8391a071e, type: 3}
+  - {fileID: 12800000, guid: 49bb83ffd5ca955419d64e9014e87a08, type: 3}
+  - {fileID: 12800000, guid: 766d2189c21afe944862be7196bfeafe, type: 3}
+  customCharacters: 
+  fontRenderingMode: 0
+  ascentCalculationMode: 1
+  useLegacyBoundsCalculation: 0
+  shouldRoundAdvanceValue: 1
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

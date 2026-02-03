@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 65ae6cc51cb840e8a41aa5721daef23b, type: 3}
+  m_Name: Overlay Tile Settings All 1
+  m_EditorClassIdentifier: 
+  ShowAllTilesAtOnce: 0
+  DelayBetweenTiles: 0.037
+  MovementEaseType: 27
+  MovementDuration: 0.75
+  ScaleEaseType: 24
+  ScaleDuration: 0.85
+  ScaleDelay: 0.65
+  BaseMaterial: {fileID: 2100000, guid: 5eec960d184a4c04f84b885693ce6a1b, type: 2}
+  HighlightedMaterial: {fileID: 2100000, guid: adfb6985956fa454fafbf253ab7959ce, type: 2}

@@ -1,0 +1,204 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0893d985b23345c7a2ad6024dde37c0f, type: 3}
+  m_Name: BallSettings
+  m_EditorClassIdentifier: 
+  LowPassSpeed: 2.8
+  LowPassVerticalMovementAmount: 0.3
+  LowPassYMoveTime: 0.8
+  LowPassUseCustomCurve: 1
+  LowPassEaseType: 6
+  LowPassCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0
+      inSlope: 2
+      outSlope: 2
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0
+      outWeight: 0
+    - serializedVersion: 3
+      time: 1
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0
+      outWeight: 0
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  LowPassYCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0
+      inSlope: 2
+      outSlope: 2
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0
+      outWeight: 0
+    - serializedVersion: 3
+      time: 0.25
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.03709547
+    - serializedVersion: 3
+      time: 0.5
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    - serializedVersion: 3
+      time: 0.62886715
+      value: 0.5016848
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    - serializedVersion: 3
+      time: 0.75
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    - serializedVersion: 3
+      time: 0.8142212
+      value: 0.19665527
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    - serializedVersion: 3
+      time: 0.88517755
+      value: 0.0014332058
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    - serializedVersion: 3
+      time: 0.93524706
+      value: 0.06185042
+      inSlope: -0.032395713
+      outSlope: -0.032395713
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    - serializedVersion: 3
+      time: 1
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0
+      outWeight: 0
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  LowPassRotation: 720
+  LowPassXRotationTime: 1
+  HighPassSpeed: 5.5
+  HighPassUseCustomCurve: 1
+  HighPassRotation: 512
+  HighPassBounceStrength: 1
+  HighPassEaseType: 0
+  HighPassEaseCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0
+      inSlope: 7.169811
+      outSlope: 7.169811
+      tangentMode: 0
+      weightedMode: 2
+      inWeight: 0
+      outWeight: 0.0375
+    - serializedVersion: 3
+      time: 1
+      value: 1
+      inSlope: 23.396248
+      outSlope: 0.285096
+      tangentMode: 1
+      weightedMode: 3
+      inWeight: 0.012499988
+      outWeight: 0
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  HighPassBaseVerticalMovement: 1.6
+  ShootSpeed: 8
+  ShootEaseType: 18
+  ShootEaseCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0.0005722046
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0
+      outWeight: 0
+    - serializedVersion: 3
+      time: 0.028283386
+      value: 0.12856445
+      inSlope: 1.4471064
+      outSlope: 0.91290253
+      tangentMode: 1
+      weightedMode: 2
+      inWeight: 0.33333334
+      outWeight: 0.3560081
+    - serializedVersion: 3
+      time: 1.0006104
+      value: 1
+      inSlope: -0.0474524
+      outSlope: -0.0474524
+      tangentMode: 0
+      weightedMode: 3
+      inWeight: 0.07430678
+      outWeight: 0
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  ShootRotation: 720
+  ShootRotationTime: 1
+  BounceRotation: 180
+  BallKickSoft: {fileID: 8300000, guid: b9b1dc0851f92ad4299120f7ba75cc20, type: 3}
+  BallKickMedium: {fileID: 8300000, guid: 3d685988c19d16349809282f767748ed, type: 3}
+  BallKickStrong: {fileID: 8300000, guid: 8b383503cbe1df945949dd7ff7d274d2, type: 3}
+  BallTouch: {fileID: 8300000, guid: c520927b4fa66fa44b128435e0b43273, type: 3}

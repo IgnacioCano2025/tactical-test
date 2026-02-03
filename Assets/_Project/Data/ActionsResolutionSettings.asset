@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b2536ae3422b46a29e56ce4bb3ba75ea, type: 3}
+  m_Name: ActionsResolutionSettings
+  m_EditorClassIdentifier: 
+  ShootMultiplier: 1
+  ShootDistanceMultiplier: 45
+  ShootDistancePenalty: -20
+  ShootSkillWeight: 5
+  DistanceThresholdToBall: 5
+  GlobalMultiplier: 1.75
+  LowPassMultiplier: 12
+  LowPassDistanceMultiplier: 0.1
+  LongPassMultiplier: 14
+  LongPassDistanceMultiplier: 0.1
+  TackleMultiplier: 3
